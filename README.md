@@ -15,6 +15,7 @@ NAVER Cloud Platform에 3계층(web, app, db) 서비스를 올리기 위한 인�
 | `terraform validate` | 통과 |
 | `terraform test` (설계 규칙 7건) | 통과 |
 | checkov 보안 설정 검사 | 통과 34건, 실패 0건, 사유를 적고 제외 5건 |
+| GitHub Actions 자동 검사 | 통과 |
 | 실제 클라우드에 적용 | 아직 하지 않았습니다 |
 | 서버, 로드밸런서, DB | 아직 작성하지 않았습니다 |
 
@@ -94,7 +95,7 @@ terraform test
 checkov -d . --config-file .checkov.yaml
 ```
 
-저장소에 올리면 GitHub Actions가 서식 확인과 위 검사들을 자동으로 실행하도록 설정해 두었습니다. 이 자동 검사는 아직 GitHub에서 돌려 보지 않았습니다.
+저장소에 올리면 GitHub Actions가 서식 확인과 위 검사들을 자동으로 실행합니다.
 
 실제로 만들 때는 본인 계정의 API 키와 접속 주소가 필요합니다.
 
