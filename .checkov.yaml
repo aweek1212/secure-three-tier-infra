@@ -1,0 +1,8 @@
+# 보안 설정 검사 도구(checkov) 설정
+framework:
+  - terraform
+skip-path:
+  - .terraform
+  - tests
+compact: true
+quiet: true

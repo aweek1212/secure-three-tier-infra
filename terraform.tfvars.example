@@ -1,0 +1,8 @@
+# 이 파일을 terraform.tfvars로 복사한 뒤 값을 바꿔 쓴다.
+# terraform.tfvars는 .gitignore에 들어 있어 저장소에 올라가지 않는다.
+
+# 본인 공인 주소 한 개만 허용한다. 아래 값은 문서용 예시 주소다.
+admin_cidr = "203.0.113.10/32"
+
+# name_prefix = "tier3"
+# zone        = "KR-1"
